@@ -39,9 +39,16 @@ h1,h2,.serif{font-family:Fraunces,Georgia,serif;font-weight:600}
 .tile{background:#FBF7F0;border:1px solid #E3D4BC;border-radius:18px;padding:18px 16px 18px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 0 #fff inset,0 8px 20px -14px rgba(60,36,20,.35)}
 .ico{width:52px;height:52px;border-radius:50%;background:#EFE3D0;display:flex;align-items:center;justify-content:center;margin-bottom:8px;box-shadow:inset 0 0 0 1px #E2D0B4}
 .ico svg{width:32px;height:32px}
-.tb{margin:0;font-family:Fraunces,serif;font-size:19px;font-weight:600;line-height:1.15}
+.tk{margin:0;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#A8232B}
+.tw{will-change:transform}.tw .tile{height:100%}
+.perk{margin:2px 4px 0;font-size:14px;line-height:1.5;color:#6A5646}
+.spark{position:absolute;width:14px;height:14px;pointer-events:none;will-change:transform}
+.spark svg{width:100%;height:100%;animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25;transform:scale(.6) rotate(20deg)}}
+[data-px]{will-change:transform}
+.tb{margin:2px 0 0;font-family:Fraunces,serif;font-size:19px;font-weight:600;line-height:1.15}
 .ts{margin:0;font-size:13px;line-height:1.4;color:#6A5646}
-.opus{margin-top:44px;background:#17100F;color:#F4ECDD;padding:56px 24px 44px;overflow:hidden}
+.opus{margin-top:44px;background:#17100F;color:#F4ECDD;padding:72px 24px 52px;overflow:hidden}
 .opus::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .92 0 0 0 0 .8 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:220px;opacity:.07;pointer-events:none}
 .opus::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 35%,transparent 40%,rgba(0,0,0,.55));pointer-events:none}
 X
@@ -69,7 +76,7 @@ X
 .who .role{font-size:14px;line-height:1.4;color:#6A5646;margin-top:2px}
 .list p{margin:0;padding:13px 0;border-top:1px solid #D3C0A3;font-size:15px;line-height:1.45}
 .list p:last-child{border-bottom:1px solid #D3C0A3}
-.winter{padding:52px 24px 36px;display:flex;flex-direction:column;gap:24px}
+.winter{padding:52px 24px 56px;display:flex;flex-direction:column;gap:24px}
 .tl{position:relative}
 .tl .line{position:absolute;left:9px;top:8px;bottom:34px;width:2px;background:linear-gradient(#C9A35E,#B08A4A);transform-origin:top}
 .step{position:relative;padding:0 0 28px 40px}
@@ -88,12 +95,12 @@ X
 .l1{background:#17100F;color:#F4ECDD}.l1 small{color:#CDBBA6}.l1 svg{color:#E9C987}
 .l2{background:#FBF7F0;border:1px solid #E3D4BC;color:#2B211C}.l2 small{color:#6A5646}.l2 svg{color:#A8232B}
 .more-links a:focus-visible{outline:2px solid #A8232B;outline-offset:3px}
-.foot{text-align:center;padding:0 24px 40px;font-size:12px;color:#9A8670}
+.foot{text-align:center;padding:8px 24px 48px;font-size:13px;line-height:1.5;color:#8A7560}.foot a{color:#A8232B}
 /* motion */
 @keyframes lid{from{transform:translate(0,0) rotate(0)}}
-.lid{transform-box:view-box;transform-origin:70px 134px;transform:translate(-12px,-70px) rotate(-12deg);animation:lid 1.1s cubic-bezier(.3,1.25,.5,1) .6s backwards}
+.lid{transform-box:view-box;transform-origin:70px 134px;transform:translate(-12px,calc(-70px - var(--lift,0px))) rotate(calc(-12deg - var(--rot,0deg)));animation:lid 1.1s cubic-bezier(.3,1.25,.5,1) .6s backwards}
 @keyframes up{from{transform:translateY(76px)}}
-.up{animation:up .9s cubic-bezier(.2,1.2,.4,1) var(--d) backwards}
+.up{transform:translateY(calc(var(--vl,0px) * -1));animation:up .9s cubic-bezier(.2,1.2,.4,1) var(--d) backwards}
 @keyframes bob{50%{transform:translateY(-4px)}}
 .bob{animation:bob 4s ease-in-out 2.6s infinite}
 @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}}
@@ -142,8 +149,9 @@ X
 <main class="page">
 <div class="paper-layer"></div>
 <section class="hero">
-<p class="kicker">Joyeux Noël, Janus</p>
-<div class="bob"><svg class="hero-art" viewBox="0 0 320 300" role="img" aria-label="An open gift box with six small wine bottles rising out of it">
+<span class="spark" data-px="-.25" style="left:10%;top:120px;width:16px;height:16px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" data-px="-.4" style="left:84%;top:90px;width:12px;height:12px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:1.1s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" data-px="-.15" style="left:90%;top:300px;width:18px;height:18px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0.6s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" data-px="-.35" style="left:6%;top:330px;width:10px;height:10px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:1.8s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" data-px="-.5" style="left:72%;top:40px;width:9px;height:9px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:2.4s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#A8232B"/></svg></span><span class="spark" data-px="-.45" style="left:22%;top:250px;width:8px;height:8px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0.3s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#A8232B"/></svg></span>
+<p class="kicker" data-px=".35">Joyeux Noël, Janus</p>
+<div data-px=".1"><div class="bob"><svg class="hero-art" viewBox="0 0 320 300" role="img" aria-label="An open gift box with six small wine bottles rising out of it">
 <ellipse cx="160" cy="286" rx="128" ry="10" fill="#3A2414" fill-opacity=".16" filter="url(#blurf)"/>
 <path d="M58 170l16-34 24 22 22-30 22 26 20-32 22 30 22-26 22 30 22-24 20 30Z" fill="url(#tissue)" filter="url(#grainf)"/>
 <g transform="translate(68,110)"><g class="up" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#E3C46E"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g><g transform="translate(92,110)"><g class="up" style="--d:1.37s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#E59A88"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g><g transform="translate(116,110)"><g class="up" style="--d:1.49s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#9C2A3A"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g><g transform="translate(140,110)"><g class="up" style="--d:1.61s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#6A1424"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g><g transform="translate(164,110)"><g class="up" style="--d:1.73s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#B3432E"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g><g transform="translate(188,110)"><g class="up" style="--d:1.85s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#C7862F"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g>
@@ -157,23 +165,24 @@ X
 <path d="M160 134c-14-16-32-18-36-10M160 134c14-16 32-18 36-10" stroke="#6E121A" stroke-opacity=".6" stroke-width="1.1" fill="none"/>
 <path d="M156 136l-10 22 7-2 4 6 3-24Zm8 0 10 22-7-2-4 6-3-24Z" fill="url(#ribbon)"/>
 <circle cx="160" cy="133" r="7" fill="#8E1E26"/><circle cx="158" cy="131" r="2.2" fill="#FFFFFF" fill-opacity=".3"/></g>
-</svg></div>
-<h1>Three months of wine, delivered</h1>
-<p class="sub">Le Club du Dégustateur<br>January, February and March 2027</p>
+</svg></div></div>
+<div data-px=".17"><h1>Three months of wine, delivered</h1>
+<p class="sub">Le Club du Dégustateur<br>January, February and March 2027</p></div>
 </section>
 <section class="box reveal">
-<p class="lbl"><span>In every box</span><span></span></p>
+<p class="lbl"><span>Each month</span><span></span></p>
 <div class="tiles">
-<div class="tile" style="--d:0.00s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6h6v6h-6zM28 6h6v6h-6z"/><rect x="13" y="12" width="8" height="30" rx="4"/><rect x="27" y="12" width="8" height="30" rx="4"/><path d="M13 26h8M27 26h8"/></svg></span><p class="tb">6 vinottes</p><p class="ts">little 2 cl bottles of wine to taste</p></div>
-<div class="tile" style="--d:0.12s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 12c-6-4-14-4-18-2v28c4-2 12-2 18 2 6-4 14-4 18-2V10c-4-2-12-2-18 2Z"/><path d="M24 12v28M11 18h8M11 24h8M29 18h8M29 24h8"/></svg></span><p class="tb">A tasting booklet</p><p class="ts">on what's in the glass</p></div>
-<div class="tile" style="--d:0.24s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M21 17v10l8-5Z"/><path d="M16 40h16"/></svg></span><p class="tb">2 video classes</p><p class="ts">with Yann Rousselin, to taste along</p></div>
-<div class="tile" style="--d:0.36s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H18l-6 6v-6H8a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z"/><path d="M38 20h2a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-2v5l-5-5h-9"/><circle cx="12" cy="21" r=".8"/><circle cx="19" cy="21" r=".8"/><circle cx="26" cy="21" r=".8"/></svg></span><p class="tb">A live session</p><p class="ts">to ask him your questions</p></div>
+<div class="tw" data-px="-.035"><div class="tile" style="--d:0.00s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="18" width="36" height="22" rx="2"/><path d="M4 12h40v7H4zM24 12v28"/><path d="M24 12c-3-6-11-7-11-2 0 3 6 2 11 2Zm0 0c3-6 11-7 11-2 0 3-6 2-11 2Z"/></svg></span><p class="tk">Around the 25th</p><p class="tb">The box arrives</p><p class="ts">6 vinottes, little 2 cl bottles, and a booklet</p></div></div>
+<div class="tw" data-px=".035"><div class="tile" style="--d:0.12s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M21 17v10l8-5Z"/><path d="M16 40h16"/></svg></span><p class="tk">When you like</p><p class="tb">Watch the classes</p><p class="ts">A masterclass and two shorter videos with Yann, each on a grape, a region or a style</p></div></div>
+<div class="tw" data-px="-.035"><div class="tile" style="--d:0.24s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 6h16l-1 12a7 7 0 0 1-14 0Z"/><path d="M24 25v13M17 42h14"/><path d="M17.4 13h13.2"/></svg></span><p class="tk">Glass in hand</p><p class="tb">Taste along</p><p class="ts">He talks you through each wine, with a tasting sheet to fill in</p></div></div>
+<div class="tw" data-px=".035"><div class="tile" style="--d:0.36s"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="#2B211C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H18l-6 6v-6H8a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z"/><path d="M38 20h2a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-2v5l-5-5h-9"/><circle cx="12" cy="21" r=".8"/><circle cx="19" cy="21" r=".8"/><circle cx="26" cy="21" r=".8"/></svg></span><p class="tk">Once a month</p><p class="tb">Ask him live</p><p class="ts">A session with Yann and other members, with a replay</p></div></div>
 </div>
+<p class="perk">The videos stay yours for life, and members get 10% off Le Coam's other courses.</p>
 </section>
 <section class="opus reveal">
 <div id="dust" aria-hidden="true"></div>
-<div class="head"><p class="gold">In January's box</p><h2>Opus One</h2><p class="place">Oakville, Napa Valley</p></div>
-<div class="stage"><div class="halo"></div><svg class="bottle" viewBox="0 0 120 344" role="img" aria-label="A bottle of Opus One">
+<div class="head" data-px=".05"><p class="gold">In January's box</p><h2>Opus One</h2><p class="place">Oakville, Napa Valley</p></div>
+<div class="stage"><div class="halo" data-px=".1"></div><div data-px="-.07"><svg class="bottle" viewBox="0 0 120 344" role="img" aria-label="A bottle of Opus One">
 <ellipse cx="60" cy="342" rx="52" ry="5" fill="#000" fill-opacity=".6" filter="url(#blurf)"/>
 <path d="M48 0h24v84c0 18 36 30 36 66v178a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V150c0-36 36-48 36-66Z" fill="url(#bglass)"/>
 <path d="M48 0h24v84c0 18 36 30 36 66v178a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V150c0-36 36-48 36-66Z" fill="none" stroke="#E9C987" stroke-opacity=".16" stroke-width="1"/>
@@ -186,7 +195,7 @@ X
 <text x="60" y="277" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="5.4" letter-spacing="1.6" fill="#5A4A3F">NAPA VALLEY</text>
 <text x="60" y="286" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="4.9" letter-spacing="1.4" fill="#5A4A3F">RED WINE</text>
 <g clip-path="url(#bclip)"><rect class="sweep" x="0" y="0" width="22" height="344" fill="#FFFFFF" fill-opacity=".13"/><rect x="20" y="140" width="5" height="190" rx="2.5" fill="#FFFFFF" fill-opacity=".1"/><path d="M50 4v80" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/></g>
-</svg></div>
+</svg></div></div>
 <p class="body">Robert Mondavi and Baron Philippe de Rothschild of Château Mouton Rothschild first talked about it in 1970: a Bordeaux-style red, made in California. It became one of Napa Valley's most famous and most expensive wines.</p>
 <div class="facts"><div><b>1979</b><span>first vintage</span></div><div><b>5</b><span>Bordeaux grapes, mostly Cabernet Sauvignon</span></div><div><b>1</b><span>class just for this wine</span></div></div>
 <p class="notes">Expect blackcurrant, dark cherry and violet, with vanilla and spice from French oak.</p>
@@ -195,7 +204,7 @@ X
 </section>
 <section class="teacher">
 <p class="lbl"><span>Your teacher</span><span></span></p>
-<div class="who"><img src="yann.jpg" width="84" height="84" alt="Yann Rousselin"><div><p class="name">Yann Rousselin</p><p class="role">Founder of Le Coam, a wine school in Paris</p></div></div>
+<div class="who"><img data-px="-.06" src="yann.jpg" width="84" height="84" alt="Yann Rousselin"><div><p class="name">Yann Rousselin</p><p class="role">Founder of Le Coam, a wine school in Paris</p></div></div>
 <div class="list">
 <p>An engineer who switched to wine and trained in oenology</p>
 <p>Holds the WSET Advanced certificate, the wine trade's standard course</p>
@@ -206,17 +215,13 @@ X
 <p class="lbl"><span>Your winter</span><span></span></p>
 <div class="tl"><span class="line"></span>
 <div class="step now" style="--d:.3s"><span class="dot"></span><p class="when">25 December</p><p class="what">You open this</p></div>
-<div class="step" style="--d:.9s"><span class="dot"></span><p class="when">Early January</p><p class="what">The first box arrives, with the Opus One</p><p class="more">Logins for the classes come by email.</p></div>
+<div class="step" style="--d:.9s"><span class="dot"></span><p class="when">January</p><p class="what">The first box arrives, with the Opus One</p><p class="more">Logins for the classes come by email.</p></div>
 <div class="step" style="--d:1.5s"><span class="dot"></span><p class="when">February</p><p class="what">The second box</p></div>
 <div class="step" style="--d:2.1s"><span class="dot"></span><p class="when">March</p><p class="what">The third and last box</p></div>
 </div>
 </section>
-<section class="more-links">
-<p class="lbl" style="margin-bottom:6px"><span>Find out more</span><span></span></p>
-<a class="l1" href="https://masterclass-degustation.com/"><span><b>Le Club du Dégustateur</b><small>The club's own page, in French</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-<a class="l2" href="https://www.lecoam.eu/"><span><b>Le Coam</b><small>Yann's wine school in Paris</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-</section>
-<p class="foot">Joyeux Noël</p>
+
+<p class="foot">A question or a new address? Le Coam: <a href="mailto:contact@lecoam.eu">contact@lecoam.eu</a></p>
 </main>
 <script>
 (function(){
@@ -224,7 +229,14 @@ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var els=document.querySelectorAll('.reveal');
 if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
 else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.18});els.forEach(function(e){io.observe(e)});}
-if(!reduce){var d=document.getElementById('dust');for(var i=0;i<20;i++){var s=document.createElement('span');s.className='dust';var z=(1.5+Math.random()*2.5).toFixed(1)+'px';s.style.left=(Math.random()*100).toFixed(1)+'%';s.style.width=z;s.style.height=z;s.style.animationDuration=(9+Math.random()*8).toFixed(1)+'s';s.style.animationDelay=(-Math.random()*17).toFixed(1)+'s';d.appendChild(s);}}
+if(!reduce){
+var px=[].slice.call(document.querySelectorAll('[data-px]')),art=document.querySelector('.hero-art'),tick=false;
+function frame(){tick=false;var vh=window.innerHeight,y=window.scrollY;
+px.forEach(function(el){var r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;var top=r.top+y+r.height/2<vh,c=top?-y:r.top+r.height/2-vh/2,v=c*-parseFloat(el.dataset.px);if(!top)v=Math.max(-46,Math.min(46,v));else if(el.parentElement.classList.contains('hero'))el.style.opacity=Math.max(0,1-y/560).toFixed(3);el.style.transform='translate3d(0,'+v.toFixed(1)+'px,0)';});
+var k=Math.min(y/420,1);art.style.setProperty('--lift',(k*46).toFixed(1)+'px');art.style.setProperty('--rot',(k*14).toFixed(1)+'deg');art.style.setProperty('--vl',(k*18).toFixed(1)+'px');}
+function onScroll(){if(!tick){tick=true;requestAnimationFrame(frame);}}
+window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);frame();
+var d=document.getElementById('dust');for(var i=0;i<20;i++){var s=document.createElement('span');s.className='dust';var z=(1.5+Math.random()*2.5).toFixed(1)+'px';s.style.left=(Math.random()*100).toFixed(1)+'%';s.style.width=z;s.style.height=z;s.style.animationDuration=(9+Math.random()*8).toFixed(1)+'s';s.style.animationDelay=(-Math.random()*17).toFixed(1)+'s';d.appendChild(s);}}
 })();
 </script>
 </body>
