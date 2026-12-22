@@ -1,343 +1,79 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Merry Christmas, Janus</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Merry Christmas, Janus</title>
 <meta name="description" content="A present for Janus.">
 <meta property="og:title" content="Merry Christmas, Janus">
 <meta property="og:description" content="A present for you.">
-<meta property="og:image" content="https://kyleyake.github.io/og.jpg?v=2">
+<meta property="og:image" content="https://kyleyake.github.io/og.jpg?v=3">
 <meta property="og:type" content="website">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F2EADD">
-<link rel="icon" href="icon.png?v=2">
-<link rel="apple-touch-icon" href="icon.png?v=2">
+<meta name="theme-color" content="#F2E8D5">
+<link rel="icon" href="icon.png?v=3">
+<link rel="apple-touch-icon" href="icon.png?v=3">
 <meta name="apple-mobile-web-app-title" content="Janus">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Playfair+Display:wght@600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}
-html{background:#E7DCCB}
-body{margin:0;font-family:'DM Sans',system-ui,sans-serif;color:#2B211C;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
-.page{max-width:480px;margin:0 auto;background:#F2EADD;position:relative;overflow:hidden;box-shadow:0 0 60px rgba(60,36,20,.12)}
-.paper{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:220px;}
-.paper-layer{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:220px;opacity:.28;mix-blend-mode:multiply;pointer-events:none}
-section{position:relative}
-.lbl{display:flex;align-items:center;gap:12px;margin:0}
-.lbl span:first-child{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#8A6A4A;white-space:nowrap}
-.lbl span:last-child{flex:1;height:1px;background:#D3C0A3}
-h1,h2,.serif{font-family:Fraunces,Georgia,serif;font-weight:600}
-.hero{padding:22px 24px 0;text-align:center;display:flex;flex-direction:column;align-items:center}
-.kicker{margin:0;font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#8A6A4A}
-.hero-art{width:100%;max-width:360px;height:auto;margin:6px 0 0;overflow:visible}
-.hero h1{margin:4px 0 0;font-size:clamp(36px,11vw,46px);line-height:1.04;letter-spacing:-.015em}
-.hero p.sub{margin:12px 0 0;font-size:15px;line-height:1.5;color:#6A5646}
-.box{padding:32px 20px 0;display:flex;flex-direction:column;gap:18px}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.tile{background:#FBF7F0;border:1px solid #E3D4BC;border-radius:18px;padding:18px 16px 18px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 0 #fff inset,0 8px 20px -14px rgba(60,36,20,.35)}
-.ico{width:52px;height:52px;border-radius:50%;background:#EFE3D0;display:flex;align-items:center;justify-content:center;margin-bottom:8px;box-shadow:inset 0 0 0 1px #E2D0B4}
-.ico svg{width:32px;height:32px}
-.tk{margin:0;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#A8232B}
-.tw{}.tw .tile{height:100%}
-.mini{width:100%;max-width:132px;height:auto;margin-top:auto;padding-top:12px}
-.perk{margin:2px 4px 0;font-size:14px;line-height:1.5;color:#6A5646}
-.spark{position:absolute;width:14px;height:14px;pointer-events:none;will-change:transform}
-.spark svg{width:100%;height:100%;animation:tw 3.2s ease-in-out infinite}
-@keyframes tw{50%{opacity:.25;transform:scale(.6) rotate(20deg)}}
-.tb{margin:2px 0 0;font-family:Fraunces,serif;font-size:19px;font-weight:600;line-height:1.15}
-.ts{margin:0;font-size:13px;line-height:1.4;color:#6A5646}
-.opus{margin-top:36px;background:#17100F;color:#F4ECDD;padding:72px 24px 52px;overflow:hidden}
-.opus::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .92 0 0 0 0 .8 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:220px;opacity:.07;pointer-events:none}
-.opus::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 35%,transparent 40%,rgba(0,0,0,.55));pointer-events:none}
-X
-.opus .head{text-align:center;display:flex;flex-direction:column;gap:10px}
-.opus .head .place{margin-top:12px}
-.gold{margin:0;font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#C9A35E}
-.opus h2{margin:0;font-size:clamp(46px,15vw,58px);line-height:1.12;letter-spacing:-.01em}
-.opus .place{margin:0;font-size:14px;color:#CDBBA6}
-.stage{position:relative;display:flex;justify-content:center;margin:20px 0 26px;height:450px}
-.stage .halo{position:absolute;top:0;left:50%;width:420px;height:450px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(201,163,94,.32),rgba(201,163,94,.07) 60%,transparent)}
-.bottle{position:relative;width:150px;height:430px;overflow:visible}
-.dust{position:absolute;bottom:0;border-radius:50%;background:#E9C987;opacity:0;animation:dust linear infinite;pointer-events:none;z-index:0}
-.opus p.body{margin:0;font-size:15px;line-height:1.65;color:#E4D6C3}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}
-.facts div{display:flex;flex-direction:column;gap:4px;padding-top:14px;border-top:1px solid rgba(233,201,135,.28)}
-.facts b{font-family:Fraunces,serif;font-size:26px;font-weight:600;color:#E9C987;line-height:1}
-.facts span{font-size:12px;line-height:1.35;color:#CDBBA6}
-.notes{margin:0 0 22px;font-size:14px;line-height:1.55;color:#CDBBA6}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chips span{border:1px solid rgba(233,201,135,.42);border-radius:999px;padding:7px 12px;font-size:12.5px;color:#E9C987;white-space:nowrap}
-.teacher{padding:36px 24px 0;display:flex;flex-direction:column;gap:20px}
-.who{display:flex;align-items:center;gap:16px}
-.who img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 3px #F2EADD,0 0 0 4px #C9A35E,0 10px 24px -10px rgba(60,36,20,.5)}
-.who p{margin:0}
-.who .name{font-family:Fraunces,serif;font-size:28px;font-weight:600;line-height:1.1}
-.who .role{font-size:14px;line-height:1.4;color:#6A5646;margin-top:2px}
-.list p{margin:0;padding:13px 0;border-top:1px solid #D3C0A3;font-size:15px;line-height:1.45}
-.book{display:flex;align-items:center;justify-content:space-between;gap:12px;color:inherit;text-decoration:none}.book svg{width:18px;height:18px;flex-shrink:0;color:#A8232B}
-.list p:last-child{border-bottom:1px solid #D3C0A3}
-.winter{padding:36px 24px 32px;display:flex;flex-direction:column;gap:24px}
-.tl{position:relative}
-.tl .line{position:absolute;left:9px;top:8px;bottom:34px;width:2px;background:linear-gradient(#C9A35E,#B08A4A);transform-origin:top}
-.step{position:relative;padding:0 0 28px 40px}
-.step:last-child{padding-bottom:0}
-.step .dot{position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:#F2EADD;border:2px solid #A8232B}
-.step.now .dot{background:#A8232B;box-shadow:0 0 0 5px rgba(168,35,43,.14)}
-.step .when{margin:0;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8A6A4A}
-.step .what{margin:4px 0 0;font-family:Fraunces,serif;font-size:22px;font-weight:600;line-height:1.2}
-.step .more{margin:4px 0 0;font-size:14px;line-height:1.45;color:#6A5646}
-.more-links{padding:0 24px 48px;display:flex;flex-direction:column;gap:12px}
-.more-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:10px 20px;border-radius:16px;text-decoration:none}
-.more-links a span{display:flex;flex-direction:column;gap:2px}
-.more-links a b{font-family:Fraunces,serif;font-size:18px;font-weight:600}
-.more-links a small{font-size:12px}
-.more-links a svg{width:20px;height:20px;flex-shrink:0}
-.l1{background:#17100F;color:#F4ECDD}.l1 small{color:#CDBBA6}.l1 svg{color:#E9C987}
-.l2{background:#FBF7F0;border:1px solid #E3D4BC;color:#2B211C}.l2 small{color:#6A5646}.l2 svg{color:#A8232B}
-.more-links a:focus-visible{outline:2px solid #A8232B;outline-offset:3px}
-.foot{text-align:center;padding:8px 24px 48px;font-size:13px;line-height:1.5;color:#8A7560}.foot a{color:#A8232B}
-/* motion */
-@keyframes lid{from{transform:translate(0,0) rotate(0)}}
-@keyframes up{from{transform:translateY(76px)}}
-@keyframes bob{50%{transform:translateY(-4px)}}
-@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}}
-.hero .kicker,.hero h1,.hero p.sub{animation:fadeUp .9s ease-out backwards}
-.hero h1{animation-delay:1.9s}.hero p.sub{animation-delay:2.1s}
-.reveal .tile{opacity:0}
-.reveal.in .tile{opacity:1;animation:fadeUp .7s ease-out var(--d) backwards}
-@keyframes sweep{0%,55%{transform:translateX(-160px) skewX(-18deg)}100%{transform:translateX(220px) skewX(-18deg)}}
-.sweep{animation:sweep 5.5s ease-in-out infinite}
-@keyframes dust{0%{transform:translateY(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-640px);opacity:0}}
-@keyframes rise{from{opacity:0;transform:translateY(60px) scale(.96)}}
-.reveal .bottle{opacity:0}
-.reveal.in .bottle{opacity:1;animation:rise 1.4s cubic-bezier(.2,1,.3,1) backwards}
-@keyframes breathe{50%{opacity:.6}}
-.halo{animation:breathe 5s ease-in-out infinite}
-@keyframes line{from{transform:scaleY(0)}}
-@keyframes pop{from{transform:scale(0)}}
-.reveal .tl .line{transform:scaleY(0)}
-.reveal.in .tl .line{transform:none;animation:line 5.2s cubic-bezier(.45,0,.55,1) .3s backwards}
-.reveal.in .step .dot{animation:pop .8s cubic-bezier(.3,1.5,.5,1) var(--d) backwards}
-.reveal.in .step .when,.reveal.in .step .what,.reveal.in .step .more{animation:fadeUp 1.1s ease-out var(--d) backwards}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.reveal .tile,.reveal .bottle{opacity:1}.reveal .tl .line{transform:none}}
-
-.page:not(.opened) .hero{min-height:100svh}
-.page:not(.opened)>section:not(.hero),.page:not(.opened)>nav{display:none}
-.hello{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(36px,11vw,48px);line-height:1.05;letter-spacing:-.015em;color:#A8232B;animation:fadeUp 1s ease-out .2s backwards}
-.hero-art{max-width:400px;margin:8px -10px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.hint{margin:6px 0 0;font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#8A6A4A;animation:hint 1.6s ease-in-out infinite;transition:opacity .3s}
-@keyframes hint{50%{opacity:.35}}
-.opened .hint{opacity:0;animation:none;height:0;margin:0}
-.hero h1{font-size:clamp(28px,8.4vw,36px);margin-top:10px}
-.page:not(.opened) .hero h1,.page:not(.opened) .hero p.sub{visibility:hidden}
-.hero h1,.hero p.sub{animation:none}
-.opened .hero h1{animation:fadeUp 1s ease-out 1.5s backwards}.opened .hero p.sub{animation:fadeUp 1s ease-out 1.75s backwards}
-.gift{transform-box:fill-box;transform-origin:50% 100%;animation:shake 2.6s ease-in-out .9s infinite}
-@keyframes shake{0%,62%,100%{transform:none}66%{transform:rotate(-4deg) translateY(-6px)}70%{transform:rotate(4deg) translateY(-8px)}74%{transform:rotate(-3deg) translateY(-4px)}78%{transform:rotate(2deg)}82%{transform:none}}
-.opened .gift{animation:none}
-.lid{transform-box:fill-box;transform-origin:50% 100%}
-.opened .lid{animation:lidfly 1.1s cubic-bezier(.25,.6,.4,1) forwards}
-@keyframes lidfly{0%{transform:none}12%{transform:translateY(8px) scale(1.04,.94)}100%{transform:translate(170px,-520px) rotate(80deg);opacity:0}}
-.opened .body{transform-box:fill-box;transform-origin:50% 100%;animation:squash .7s cubic-bezier(.3,1.6,.5,1)}
-@keyframes squash{0%{transform:scale(1.06,.9)}40%{transform:scale(.97,1.05)}100%{transform:none}}
-.pop{opacity:0;transform-box:fill-box;transform-origin:50% 50%}
-.opened .pop{opacity:1;animation:burst 1.05s cubic-bezier(.18,1.35,.4,1) var(--d) backwards}
-@keyframes burst{0%{transform:translate(var(--fx),var(--fy)) scale(.15) rotate(var(--fr));opacity:0}18%{opacity:1}100%{transform:none;opacity:1}}
-.pop.v{transform-origin:50% 100%}
-.opened .pop.v{animation-name:rise}
-@keyframes rise{0%{transform:translateY(var(--fy)) scale(.9);opacity:0}100%{transform:none;opacity:1}}
-.fl{transform-box:fill-box;transform-origin:50% 50%}
-.opened .pop:not(.v) .fl{animation:float 4.5s ease-in-out calc(var(--d) + 1.1s) infinite}
-@keyframes float{50%{transform:translateY(-6px) rotate(1.5deg)}}
-.rays{fill:#E9C987;opacity:0;transform-box:view-box;transform-origin:190px 270px}
-.opened .rays{animation:raysin 1.2s ease-out .1s forwards,spin 40s linear infinite}
-@keyframes raysin{from{opacity:0}to{opacity:.3}}
-@keyframes spin{to{transform:rotate(360deg)}}
-.flash{opacity:0;transform-box:fill-box;transform-origin:50% 50%}
-.opened .flash{animation:flash .9s ease-out}
-@keyframes flash{0%{opacity:1;transform:scale(.2)}100%{opacity:0;transform:scale(3.2)}}
-.blink{animation:hint 1.2s ease-in-out infinite}
-#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
-.draw{width:100%;max-width:132px;height:auto;margin-top:auto;padding-top:14px}
-.draw .ring{stroke-dasharray:1;stroke-dashoffset:1}
-.reveal.in .draw .ring{animation:draw 1.2s ease-out 1s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.pop{opacity:1}.rays{opacity:.3}.draw .ring{stroke-dashoffset:0}}
-</style>
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<filter id="kraftf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9 .22" numOctaves="3" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .28  0 0 0 0 .17  0 0 0 0 .07  0 0 0 .9 -.32" result="f"/><feComposite in="f" in2="SourceGraphic" operator="in" result="f2"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="f2"/></feMerge></filter>
-<filter id="grainf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .3  0 0 0 0 .22  0 0 0 0 .15  0 0 0 .5 -.2" result="f"/><feComposite in="f" in2="SourceGraphic" operator="in" result="f2"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="f2"/></feMerge></filter>
-<filter id="satinf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02 1.4" numOctaves="2" seed="11" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .22 -.06" result="f"/><feComposite in="f" in2="SourceGraphic" operator="in" result="f2"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="f2"/></feMerge></filter>
-<filter id="shadowf" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3A2414" flood-opacity=".22"/></filter>
-<pattern id="wrap" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
-<rect width="34" height="34" fill="#1F4B3A"/>
-<path transform="translate(9 9) scale(1.1)" d="M0-5c.5 3 2 4.5 5 5-3 .5-4.5 2-5 5-.5-3-2-4.5-5-5 3-.5 4.5-2 5-5Z" fill="#E2C27F"/>
-<path transform="translate(26 25) scale(.7)" d="M0-5c.5 3 2 4.5 5 5-3 .5-4.5 2-5 5-.5-3-2-4.5-5-5 3-.5 4.5-2 5-5Z" fill="#E2C27F"/>
-<circle cx="26" cy="8" r="1.3" fill="#F3E7CF"/><circle cx="8" cy="26" r="1.1" fill="#F3E7CF"/><circle cx="17" cy="17" r=".9" fill="#E2C27F"/>
-</pattern><filter id="blurf"><feGaussianBlur stdDeviation="6"/></filter>
-<linearGradient id="kraftg" x1="0" x2="1"><stop offset="0" stop-color="#AE8255"/><stop offset=".18" stop-color="#C69D6D"/><stop offset=".62" stop-color="#C39867"/><stop offset="1" stop-color="#A47A4F"/></linearGradient>
-<linearGradient id="lidg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8B285"/><stop offset=".7" stop-color="#C9A070"/><stop offset="1" stop-color="#A97F55"/></linearGradient>
-<linearGradient id="ribbon" x1="0" x2="1"><stop offset="0" stop-color="#8C1A22"/><stop offset=".3" stop-color="#C02E37"/><stop offset=".45" stop-color="#D9505A"/><stop offset=".6" stop-color="#B8262F"/><stop offset="1" stop-color="#7E161E"/></linearGradient>
-<linearGradient id="bow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D2424C"/><stop offset=".5" stop-color="#B0242D"/><stop offset="1" stop-color="#7E161E"/></linearGradient>
-<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".35"/><stop offset=".3" stop-color="#FFFFFF" stop-opacity=".8"/><stop offset=".7" stop-color="#FFFFFF" stop-opacity=".45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".25"/></linearGradient>
-<linearGradient id="cyl" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".35" stop-color="#000" stop-opacity="0"/><stop offset=".75" stop-color="#000" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
-<linearGradient id="cork" x1="0" x2="1"><stop offset="0" stop-color="#6B4A2E"/><stop offset=".4" stop-color="#9A7048"/><stop offset="1" stop-color="#5E3F26"/></linearGradient>
-<linearGradient id="tissue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF6EC"/><stop offset="1" stop-color="#E8DCC6"/></linearGradient>
-<linearGradient id="bglass" x1="0" x2="1"><stop offset="0" stop-color="#0B0809"/><stop offset=".16" stop-color="#2A1D21"/><stop offset=".24" stop-color="#4A3439"/><stop offset=".34" stop-color="#1B1215"/><stop offset=".82" stop-color="#120C0E"/><stop offset="1" stop-color="#050404"/></linearGradient>
-<linearGradient id="bcap" x1="0" x2="1"><stop offset="0" stop-color="#3E0C16"/><stop offset=".3" stop-color="#8E2333"/><stop offset=".45" stop-color="#B23A4A"/><stop offset="1" stop-color="#330A12"/></linearGradient>
-<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#8E6B32"/><stop offset=".45" stop-color="#E9C987"/><stop offset="1" stop-color="#8E6B32"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#C9A35E" stop-opacity=".32"/><stop offset=".55" stop-color="#C9A35E" stop-opacity=".08"/><stop offset="1" stop-color="#C9A35E" stop-opacity="0"/></radialGradient>
-<clipPath id="bclip"><path d="M48 0h24v84c0 18 36 30 36 66v178a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V150c0-36 36-48 36-66Z"/></clipPath>
-</defs></svg>
-<main class="page">
-<div class="paper-layer"></div>
-<section class="hero">
-<span class="spark" style="left:10%;top:120px;width:16px;height:16px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" style="left:84%;top:90px;width:12px;height:12px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:1.1s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" style="left:90%;top:300px;width:18px;height:18px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0.6s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" style="left:6%;top:330px;width:10px;height:10px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:1.8s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#C9A35E"/></svg></span><span class="spark" style="left:72%;top:40px;width:9px;height:9px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:2.4s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#A8232B"/></svg></span><span class="spark" style="left:22%;top:250px;width:8px;height:8px"><svg viewBox="0 0 20 20" aria-hidden="true" style="animation-delay:0.3s"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10Z" fill="#A8232B"/></svg></span>
-<p class="hello">Merry Christmas, Janus</p>
-<svg class="hero-art" viewBox="0 0 380 400" role="img" aria-label="A wrapped present that opens: videos, a booklet, a tasting sheet and six small wine bottles burst out">
-<g class="rays"><path d="M190 270 L519 247 L519 293Z"/><path d="M190 270 L500 383 L481 425Z"/><path d="M190 270 L427 499 L393 530Z"/><path d="M190 270 L314 576 L270 590Z"/><path d="M190 270 L178 600 L133 595Z"/><path d="M190 270 L45 567 L5 544Z"/><path d="M190 270 L-63 482 L-90 445Z"/><path d="M190 270 L-127 361 L-137 316Z"/><path d="M190 270 L-137 224 L-127 179Z"/><path d="M190 270 L-90 95 L-63 58Z"/><path d="M190 270 L5 -4 L45 -27Z"/><path d="M190 270 L133 -55 L178 -60Z"/><path d="M190 270 L270 -50 L314 -36Z"/><path d="M190 270 L393 10 L427 41Z"/><path d="M190 270 L481 115 L500 157Z"/></g>
-<circle class="flash" cx="190" cy="268" r="70" fill="#FFF6E0" filter="url(#blurf)"/>
-<ellipse cx="190" cy="388" rx="112" ry="9" fill="#3A2414" fill-opacity=".18" filter="url(#blurf)"/>
-<g transform="translate(196 92) rotate(4) scale(1.25)"><g class="pop" style="--fx:-6px;--fy:193px;--fr:-12deg;--d:0.5s"><g class="fl" style="--fd:1.15s"><rect x="-40" y="-50" width="80" height="100" rx="2" fill="#FFFDF8" filter="url(#grainf)"/>
-<text text-anchor="middle" font-family="DM Sans,sans-serif" font-size="6.4" font-weight="600" letter-spacing=".7" fill="#8E1E26"><tspan x=".35" y="-38">FICHE DE</tspan><tspan x=".35" y="-30">DÉGUSTATION</tspan></text>
-<g stroke="#2B211C" stroke-opacity=".28" stroke-width="1"><path d="M-30-22h60M-30-12h60M-30-2h44M-30 8h60M-30 18h36M-30 28h52"/></g>
-<g fill="none" stroke="#8E1E26" stroke-width="1.2"><circle cx="-26" cy="-22" r="2.6"/><circle cx="-26" cy="-12" r="2.6"/><circle cx="-26" cy="-2" r="2.6"/></g>
-<path d="M-28-24l2 3 4-5" fill="none" stroke="#8E1E26" stroke-width="1.4" stroke-linecap="round"/></g></g></g>
-<g transform="translate(86 162) rotate(-11) scale(1.25)"><g class="pop" style="--fx:104px;--fy:123px;--fr:33deg;--d:0.42s"><g class="fl" style="--fd:0.97s"><rect x="-58" y="-40" width="116" height="80" rx="9" fill="#231A17"/>
-<rect x="-51" y="-33" width="102" height="66" rx="3" fill="#6E1A26"/>
-<path d="M-51-33h102v30c-30 10-70 8-102-2Z" fill="#82222F"/>
-<circle cx="0" cy="-2" r="14" fill="#FBF3E6"/><path d="M-4-9 8-2-4 5Z" fill="#6E1A26"/>
-<rect x="-43" y="22" width="86" height="3" rx="1.5" fill="#FBF3E6" fill-opacity=".35"/><rect x="-43" y="22" width="30" height="3" rx="1.5" fill="#E9C987"/>
-<text x="-43" y="-20" font-family="DM Sans,sans-serif" font-size="6.5" font-weight="600" letter-spacing="1.4" fill="#F3E2C4">MASTERCLASS</text></g></g></g>
-<g transform="translate(298 150) rotate(9) scale(1.25)"><g class="pop" style="--fx:-108px;--fy:135px;--fr:-27deg;--d:0.58s"><g class="fl" style="--fd:1.33s"><rect x="-36" y="-48" width="72" height="96" rx="2" fill="#F6EEDF" filter="url(#grainf)"/>
-<rect x="-36" y="-48" width="8" height="96" fill="#E2D3B8"/>
-<rect x="-23" y="-40" width="52" height="80" fill="none" stroke="#C9A35E" stroke-width="1"/>
-<text text-anchor="middle" font-family="Fraunces,serif" font-size="8" letter-spacing="1" fill="#2B211C"><tspan x="3.5" y="-26">LE</tspan><tspan x="3.5" y="-16">LIVRET</tspan></text>
-<path d="M-6-8h18l-1 10a8 8 0 0 1-16 0Z M3 10v12 M-4 24h14" fill="none" stroke="#8E1E26" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-12 32h30" stroke="#C9A35E" stroke-width="1"/></g></g></g>
-<g transform="translate(52 80) rotate(-6) scale(1.25)"><g class="pop" style="--fx:138px;--fy:205px;--fr:18deg;--d:0.75s"><g class="fl" style="--fd:1.72s"><rect x="-25" y="-12" width="50" height="24" rx="12" fill="#A8232B"/><path d="M-10 11-14 20-2 12Z" fill="#A8232B"/>
-<circle cx="-14" cy="0" r="3.2" fill="#FBF3E6" class="blink"/>
-<text x="6" y="3.6" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" letter-spacing="1.6" fill="#FBF3E6">LIVE</text></g></g></g>
-<g transform="translate(326 236) rotate(12) scale(1.25)"><g class="pop" style="--fx:-136px;--fy:49px;--fr:-36deg;--d:0.8s"><g class="fl" style="--fd:1.84s"><path d="M-13-26h26l-2 18a11 11 0 0 1-22 0Z" fill="#FFFFFF" fill-opacity=".55" stroke="#5B4636" stroke-opacity=".5" stroke-width="1"/>
-<path d="M-11.7-14h23.4L11-8a11 11 0 0 1-22 0Z" fill="#8E1E26"/>
-<path d="M0 3v20M-11 25h22" stroke="#5B4636" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/></g></g></g>
-<g class="gift">
-<rect x="104" y="262" width="172" height="16" fill="#123527"/>
-<path d="M104 276l14-16 18 12 18-14 18 12 18-14 18 12 18-14 18 12 18-12 14 16Z" fill="#F3EADB"/>
-<g transform="translate(128 236) rotate(-26) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:78deg;--d:0.35s"><g class="fl" style="--fd:0.80s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#E3C46E"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g><g transform="translate(146 236) rotate(-15) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:45deg;--d:0.41s"><g class="fl" style="--fd:0.94s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#E59A88"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g><g transform="translate(166 236) rotate(-5) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:15deg;--d:0.47s"><g class="fl" style="--fd:1.08s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#9C2A3A"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g><g transform="translate(186 236) rotate(5) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:-15deg;--d:0.53s"><g class="fl" style="--fd:1.22s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#6A1424"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g><g transform="translate(206 236) rotate(15) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:-45deg;--d:0.59s"><g class="fl" style="--fd:1.36s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#B3432E"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g><g transform="translate(226 236) rotate(26) scale(1)"><g class="pop v" style="--fx:0px;--fy:70px;--fr:-78deg;--d:0.65s"><g class="fl" style="--fd:1.49s"><g transform="translate(-8,-31)"><g class="" style="--d:1.25s"><rect x="2.5" y="0" width="11" height="12" rx="2" fill="url(#cork)" filter="url(#grainf)"/><rect x="2.5" y="9" width="11" height="2" fill="#4E331F"/><rect x="0" y="10" width="16" height="52" rx="8" fill="url(#glass)" stroke="#5B4636" stroke-opacity=".55" stroke-width=".9"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="#C7862F"/><rect x="1.6" y="28" width="12.8" height="32.4" rx="6.4" fill="url(#cyl)"/><ellipse cx="8" cy="28.6" rx="6.2" ry="1.3" fill="#FFFFFF" fill-opacity=".28"/><rect x="3.6" y="14" width="2.2" height="42" rx="1.1" fill="#FFFFFF" fill-opacity=".75"/></g></g></g></g></g>
-<g class="body"><rect x="100" y="272" width="180" height="112" rx="3" fill="url(#wrap)" filter="url(#grainf)"/>
-<rect x="100" y="272" width="180" height="10" fill="#0F2E22" fill-opacity=".45"/>
-<rect x="177" y="272" width="26" height="112" fill="#B3262F"/><path d="M180 272v112M200 272v112" stroke="#8E1E26" stroke-width="1"/>
-<text x="193.2" y="326.5" text-anchor="middle" font-family="Fraunces,serif" font-size="11" letter-spacing="3" fill="#FBF3E6" transform="rotate(-90 193.2 326.5)">JANUS</text></g>
-<g class="lid"><rect x="90" y="246" width="200" height="30" rx="3" fill="url(#wrap)" filter="url(#grainf)"/><rect x="90" y="270" width="200" height="6" fill="#0F2E22" fill-opacity=".5"/>
-<rect x="177" y="246" width="26" height="30" fill="#B3262F"/><path d="M180 246v30M200 246v30" stroke="#8E1E26" stroke-width="1"/><path d="M190 248c-30-40-74-28-54-6 10 10 40 8 54 6Z" fill="#C0303A"/><path d="M190 248c30-40 74-28 54-6-10 10-40 8-54 6Z" fill="#C0303A"/>
-<path d="M190 248c-18-20-40-22-44-12M190 248c18-20 40-22 44-12" stroke="#7E161E" stroke-width="1.3" fill="none"/>
-<path d="M185 250l-12 26 8-2 5 7 4-30Zm10 0 12 26-8-2-5 7-4-30Z" fill="#A8232B"/>
-<circle cx="190" cy="247" r="8" fill="#8E1E26"/></g>
-</g>
-</svg>
-<p class="hint">Tap to open</p>
-<h1>Wine tasting classes at home</h1>
-<p class="sub">Le Club du Dégustateur<br>January to March 2027</p>
+<style>@font-face { font-family: 'Libre Caslon Text'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/0.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }@font-face { font-family: 'Libre Caslon Text'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/1.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }@font-face { font-family: 'Sorts Mill Goudy'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/2.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }*{box-sizing:border-box;margin:0;padding:0}:root{--u:calc(min(100vw,430px)/390)}body{background:#1B4736;font:italic 400 17px/1.5 "Libre Caslon Text",Georgia,serif;-webkit-font-smoothing:antialiased}main{width:min(100vw,430px);margin:auto;overflow:clip}
+section{position:relative;padding:58px 32px 54px;color:var(--t);background:url(img/cloth2.webp) 50% 0/100% auto var(--bg);background-blend-mode:multiply}
+section::before{content:"";position:absolute;inset:11px;border:40px solid transparent;border-image:var(--f) 40 stretch;pointer-events:none}section>*{position:relative}
+h1,h2,h3,h4,b,.band,.club a,.pre{font-style:normal;font-family:"Sorts Mill Goudy",serif;font-weight:400;line-height:1.02;letter-spacing:-.012em;font-feature-settings:"lnum","kern"}
+h2{font-size:calc(47*var(--u))}h3{font-size:calc(39*var(--u))}h4{font-size:25px;line-height:1.12;letter-spacing:0}h2+p,h3+p{font-size:18px;margin-top:10px}
+ul{list-style:none;margin-top:20px}li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:13px 0;align-items:baseline;border-top:1px solid color-mix(in srgb,var(--t) 34%,transparent)}li:last-child{border-bottom:1px solid color-mix(in srgb,var(--t) 34%,transparent)}
+li b{color:var(--a);font-size:29px}.g li{grid-template-columns:100px 1fr}.num li{grid-template-columns:96px 1fr;align-items:center;padding:14px 0}.num b{font-size:84px;line-height:.9;letter-spacing:-.04em}
+.winter li{grid-template-columns:104px 1fr;align-items:center;min-height:82px}.winter b{font-size:34px;white-space:nowrap}.winter small{display:block;font:italic 400 15.5px/1.35 "Libre Caslon Text";letter-spacing:0;color:var(--t)}.pl li{display:block}h2+p,h3+p,li,.club p{text-wrap:pretty}.teach h3{color:var(--a)}.pl em{font-style:normal}
+.cream{}.hero,.intro,.winter,.teach{--bg:#FFF3DC;--t:#1B4736;--a:#97212B;--f:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%2397212B%22%3E%3Cpath%20stroke-width%3D%222%22%20d%3D%22M19%202H101A17%2017%200%200%200%20118%2019V101A17%2017%200%200%200%20101%20118H19A17%2017%200%200%200%202%20101V19A17%2017%200%200%200%2019%202Z%22/%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M23%207H97A20%2020%200%200%200%20113%2023V97A20%2020%200%200%200%2097%20113H23A20%2020%200%200%200%207%2097V23A20%2020%200%200%200%2023%207Z%22/%3E%3C/svg%3E")}.months{--bg:#F8EBD3;--t:#1B4736;--a:#97212B;--f:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%2397212B%22%3E%3Cpath%20stroke-width%3D%222%22%20d%3D%22M19%202H101A17%2017%200%200%200%20118%2019V101A17%2017%200%200%200%20101%20118H19A17%2017%200%200%200%202%20101V19A17%2017%200%200%200%2019%202Z%22/%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M23%207H97A20%2020%200%200%200%20113%2023V97A20%2020%200%200%200%2097%20113H23A20%2020%200%200%200%207%2097V23A20%2020%200%200%200%2023%207Z%22/%3E%3C/svg%3E")}.club{--bg:#1B4736;--t:#FFF3DC;--a:#DDBB78;--f:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23DDBB78%22%3E%3Cpath%20stroke-width%3D%222%22%20d%3D%22M19%202H101A17%2017%200%200%200%20118%2019V101A17%2017%200%200%200%20101%20118H19A17%2017%200%200%200%202%20101V19A17%2017%200%200%200%2019%202Z%22/%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M23%207H97A20%2020%200%200%200%20113%2023V97A20%2020%200%200%200%2097%20113H23A20%2020%200%200%200%207%2097V23A20%2020%200%200%200%2023%207Z%22/%3E%3C/svg%3E")}.opus{--bg:#521019;--t:#FFF3DC;--a:#DDBB78;--f:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22none%22%20stroke%3D%22%23DDBB78%22%3E%3Cpath%20stroke-width%3D%222%22%20d%3D%22M19%202H101A17%2017%200%200%200%20118%2019V101A17%2017%200%200%200%20101%20118H19A17%2017%200%200%200%202%20101V19A17%2017%200%200%200%2019%202Z%22/%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M23%207H97A20%2020%200%200%200%20113%2023V97A20%2020%200%200%200%2097%20113H23A20%2020%200%200%200%207%2097V23A20%2020%200%200%200%2023%207Z%22/%3E%3C/svg%3E")}
+.hero{height:calc(844*var(--u));padding:0;overflow:hidden}.hero::before{bottom:calc(142*var(--u))}.hero h1{position:absolute;left:calc(31*var(--u));top:calc(112*var(--u));font-size:calc(66*var(--u));line-height:.98;color:#97212B}
+.x::after{content:"";position:absolute;left:50%;width:calc(150*var(--u));height:calc(62*var(--u));margin-left:calc(-75*var(--u));top:calc(38*var(--u));background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-116%20-62%20232%2098%22%3E%3Cg%20transform%3D%22translate%288%20-2%29%20rotate%28-14%29%20scale%281%29%22%3E%3Cpath%20d%3D%22M0%200C6-10%2010-16%2017-24C22-17%2028-15%2035-17C39-22%2041-27%2045-33C50-25%2056-21%2063-21C67-24%2070-28%2074-32C77-22%2084-10%20100%200Z%22%20fill%3D%22%232B6A4E%22/%3E%3Cpath%20d%3D%22M0%200C6%2010%2010%2016%2017%2024%2022%2017%2028%2015%2035%2017%2039%2022%2041%2027%2045%2033%2050%2025%2056%2021%2063%2021%2067%2024%2070%2028%2074%2032%2077%2022%2084%2010%20100%200Z%22%20fill%3D%22%231B4736%22/%3E%3Cpath%20d%3D%22M-6%200H94M20%200L29%2013M20%200L29%20-13M38%200L47%2013M38%200L47%20-13M56%200L65%2013M56%200L65%20-13M72%200L81%2013M72%200L81%20-13%22%20stroke%3D%22%23FFF3DC%22%20stroke-width%3D%221.7%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-8%20-2%29%20rotate%28194%29%20scale%281%20-1%29%22%3E%3Cpath%20d%3D%22M0%200C6-10%2010-16%2017-24C22-17%2028-15%2035-17C39-22%2041-27%2045-33C50-25%2056-21%2063-21C67-24%2070-28%2074-32C77-22%2084-10%20100%200Z%22%20fill%3D%22%232B6A4E%22/%3E%3Cpath%20d%3D%22M0%200C6%2010%2010%2016%2017%2024%2022%2017%2028%2015%2035%2017%2039%2022%2041%2027%2045%2033%2050%2025%2056%2021%2063%2021%2067%2024%2070%2028%2074%2032%2077%2022%2084%2010%20100%200Z%22%20fill%3D%22%231B4736%22/%3E%3Cpath%20d%3D%22M-6%200H94M20%200L29%2013M20%200L29%20-13M38%200L47%2013M38%200L47%20-13M56%200L65%2013M56%200L65%20-13M72%200L81%2013M72%200L81%20-13%22%20stroke%3D%22%23FFF3DC%22%20stroke-width%3D%221.7%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ccircle%20cx%3D%22-11%22%20cy%3D%22-4%22%20r%3D%2211%22%20fill%3D%22%2397212B%22%20stroke%3D%22%23FFF3DC%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%22-14.5%22%20cy%3D%22-8%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%22-6%22%20r%3D%2211%22%20fill%3D%22%2397212B%22%20stroke%3D%22%23FFF3DC%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%22-10%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3Ccircle%20cx%3D%221%22%20cy%3D%2211%22%20r%3D%2211%22%20fill%3D%22%2397212B%22%20stroke%3D%22%23FFF3DC%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%22-2.5%22%20cy%3D%227%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3C/svg%3E") 50%/contain no-repeat}
+.gift{position:absolute!important;width:calc(430*var(--u));left:calc(-20*var(--u));bottom:calc(130*var(--u));z-index:2}.hero .band{position:absolute;inset:auto 0 0;height:calc(130*var(--u));border:0;font-size:calc(48*var(--u));color:#FFF6EA;padding-bottom:calc(4*var(--u));z-index:3}
+.hero .band,.rib{background:url(img/ribbon.webp) 50% 50%/calc(390*var(--u)) 100% #97212B;background-blend-mode:multiply}.rib{position:absolute!important;z-index:1;left:calc(224.7*var(--u));width:calc(30.5*var(--u));bottom:calc(128*var(--u));height:calc(76*var(--u))}
+.get{margin-top:44px}.month{text-align:center;padding-bottom:4px}.stage{margin:0 -32px;height:calc(318*var(--u))}.stage img{width:100%;display:block}.st+.st{margin-top:26px}
+.pre{font-size:27px;max-width:8.4em;line-height:1.12}.opus h2{font-size:calc(108*var(--u));line-height:.86;letter-spacing:-.05em;color:var(--a);margin:22px 0 0 -4px;height:calc(436*var(--u))}.bt{position:absolute!important;height:calc(530*var(--u));right:calc(-52*var(--u));top:58px}.opus li{grid-template-columns:98px 1fr}.opus li b{font:italic 400 15.5px "Libre Caslon Text";letter-spacing:0}
+.winter{padding-bottom:58px}.face{height:calc(300*var(--u));overflow:hidden;margin:14px 0 24px;border-bottom:1px solid #1B473655}.face img{width:calc(368*var(--u));display:block;margin:0 0 0 calc(-21*var(--u))}
+.club{text-align:center;padding:52px 32px 52px}.y::after{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-116%20-62%20232%2098%22%3E%3Cg%20transform%3D%22translate%288%20-2%29%20rotate%28-14%29%20scale%281%29%22%3E%3Cpath%20d%3D%22M0%200C6-10%2010-16%2017-24C22-17%2028-15%2035-17C39-22%2041-27%2045-33C50-25%2056-21%2063-21C67-24%2070-28%2074-32C77-22%2084-10%20100%200Z%22%20fill%3D%22%237FA88A%22/%3E%3Cpath%20d%3D%22M0%200C6%2010%2010%2016%2017%2024%2022%2017%2028%2015%2035%2017%2039%2022%2041%2027%2045%2033%2050%2025%2056%2021%2063%2021%2067%2024%2070%2028%2074%2032%2077%2022%2084%2010%20100%200Z%22%20fill%3D%22%235F8D70%22/%3E%3Cpath%20d%3D%22M-6%200H94M20%200L29%2013M20%200L29%20-13M38%200L47%2013M38%200L47%20-13M56%200L65%2013M56%200L65%20-13M72%200L81%2013M72%200L81%20-13%22%20stroke%3D%22%231B4736%22%20stroke-width%3D%221.7%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28-8%20-2%29%20rotate%28194%29%20scale%281%20-1%29%22%3E%3Cpath%20d%3D%22M0%200C6-10%2010-16%2017-24C22-17%2028-15%2035-17C39-22%2041-27%2045-33C50-25%2056-21%2063-21C67-24%2070-28%2074-32C77-22%2084-10%20100%200Z%22%20fill%3D%22%237FA88A%22/%3E%3Cpath%20d%3D%22M0%200C6%2010%2010%2016%2017%2024%2022%2017%2028%2015%2035%2017%2039%2022%2041%2027%2045%2033%2050%2025%2056%2021%2063%2021%2067%2024%2070%2028%2074%2032%2077%2022%2084%2010%20100%200Z%22%20fill%3D%22%235F8D70%22/%3E%3Cpath%20d%3D%22M-6%200H94M20%200L29%2013M20%200L29%20-13M38%200L47%2013M38%200L47%20-13M56%200L65%2013M56%200L65%20-13M72%200L81%2013M72%200L81%20-13%22%20stroke%3D%22%231B4736%22%20stroke-width%3D%221.7%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ccircle%20cx%3D%22-11%22%20cy%3D%22-4%22%20r%3D%2211%22%20fill%3D%22%23C23A41%22%20stroke%3D%22%231B4736%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%22-14.5%22%20cy%3D%22-8%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%22-6%22%20r%3D%2211%22%20fill%3D%22%23C23A41%22%20stroke%3D%22%231B4736%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%22-10%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3Ccircle%20cx%3D%221%22%20cy%3D%2211%22%20r%3D%2211%22%20fill%3D%22%23C23A41%22%20stroke%3D%22%231B4736%22%20stroke-width%3D%221.4%22/%3E%3Ccircle%20cx%3D%22-2.5%22%20cy%3D%227%22%20r%3D%222.4%22%20fill%3D%22%23FFF3DC%22/%3E%3C/svg%3E")}.club a{color:inherit;font-size:calc(31*var(--u));text-underline-offset:6px;text-decoration-thickness:1px}.club p{margin-top:10px}
+.sm{--h:12px;position:relative;padding:12px;background:radial-gradient(circle,#0000 3.6px,#FFF8E8 4.1px) -6px -6px/12px 12px;filter:drop-shadow(0 1px 1px #0004) drop-shadow(0 5px 8px #0003)}.sm>*{display:block;width:100%;background:#FFF8E8;outline:6px solid #FFF8E8}
+.seal{position:absolute!important;right:calc(34*var(--u));top:calc(38*var(--u));width:108px;height:120px;padding:0;background:none}.seal img{outline:0;background:none;height:auto}
+.pm{position:absolute!important;z-index:3;width:calc(176*var(--u));height:calc(84*var(--u));right:calc(76*var(--u));top:calc(30*var(--u));background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20230%20110%22%20fill%3D%22none%22%20stroke%3D%22%232A2420%22%20stroke-width%3D%222.4%22%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2255%22%20r%3D%2250%22/%3E%3Ccircle%20cx%3D%2256%22%20cy%3D%2255%22%20r%3D%2233%22%20stroke-width%3D%221.6%22/%3E%3Cpath%20d%3D%22M118%2024q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200%22/%3E%3Cpath%20d%3D%22M118%2040q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200%22/%3E%3Cpath%20d%3D%22M118%2056q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200%22/%3E%3Cpath%20d%3D%22M118%2072q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200%22/%3E%3Cpath%20d%3D%22M118%2088q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200q9%20-7%2018%200t18%200%22/%3E%3Cg%20fill%3D%22%232A2420%22%20stroke%3D%22none%22%20font-family%3D%22Georgia%2Cserif%22%20text-anchor%3D%22middle%22%3E%3Ctext%20x%3D%2256%22%20y%3D%2252%22%20font-size%3D%2217%22%3EDEC%3C/text%3E%3Ctext%20x%3D%2256%22%20y%3D%2271%22%20font-size%3D%2219%22%3E25%3C/text%3E%3Cpath%20id%3D%22p%22%20d%3D%22M18%2055a38%2038%200%200%201%2076%200%22%20fill%3D%22none%22/%3E%3Ctext%20font-size%3D%2210.5%22%20letter-spacing%3D%221.4%22%3E%3CtextPath%20href%3D%22%23p%22%20startOffset%3D%2250%25%22%3ENORTH%20POLE%3C/textPath%3E%3C/text%3E%3C/g%3E%3C/svg%3E") 0 0/contain no-repeat;transform:rotate(-7deg);opacity:.72;mix-blend-mode:multiply}
+.sack{width:276px;height:180px;margin:0 auto 34px;padding:12px}.sack img{height:156px;object-fit:contain}
+.night{display:block;width:calc(100% + 14px);margin:-14px -7px 14px;mix-blend-mode:multiply}
+.yann{width:240px;height:276px;margin:22px auto 30px}.pi{height:252px;position:relative;overflow:hidden;background:#97212B!important}.pi img{position:absolute;width:249px;left:-15px;top:-15px}.pi span{position:absolute;left:0;right:0;bottom:0;background:#FFF8E8;color:#1B4736;text-align:center;font:400 19px/34px "Sorts Mill Goudy"}
+.sleigh{width:300px;height:180px;margin:0 auto 32px}.sleigh img{height:156px;object-fit:cover}
+.sm{--g:#F6D594}.pi{background:url(img/cloth.webp) 50% 100%/390px auto var(--g)!important;background-blend-mode:multiply!important;overflow:hidden}
+.obj{width:324px;height:276px;margin:0 auto 26px;left:50%;transform:translateX(-50%)}.obj .pi{height:252px;position:relative}.obj img{position:absolute;width:318px;right:0;bottom:-18px}.obj small{position:absolute;left:14px;top:9px;font:400 20px "Sorts Mill Goudy";color:#7E1A25;font-feature-settings:"lnum"}
+.g .obj img,.l .obj img{bottom:-10px}.st+.st{margin-top:56px}.month{padding-bottom:30px}
+.yann{width:240px;height:252px}.yann .pi{height:228px}.pi>img{}.yann .pi img{width:262px;left:-22px;top:-17px}
+.opus{padding-top:36px}.op{--g:#5C111C;width:336px;height:552px;left:50%;transform:translateX(-50%);margin-bottom:26px}.op .pi{height:528px;position:relative;padding:22px 0 0 18px;color:#FFF3DC}.op h2{height:auto;font-size:90px;margin-top:18px}.op .pre{font-size:24px}.op .bt{height:484px;width:auto;left:auto;right:-22px;top:auto;bottom:8px}.op em{position:absolute;left:18px;bottom:14px;font:400 21px/1.15 "Sorts Mill Goudy";color:#DDBB78;font-feature-settings:"lnum"}
+.sl img{display:block;width:100%;margin-bottom:30px;outline:1px solid #DDBB78;outline-offset:5px}
+.gar{position:absolute!important;left:0;top:calc(-42*var(--u));width:100%;z-index:6;filter:drop-shadow(0 6px 6px #0006)}.opus .gar,.teach .gar{transform:scaleX(-1)}
+.gift{bottom:calc(196*var(--u));-webkit-mask:linear-gradient(#000 93%,#0000 99.5%),linear-gradient(90deg,#0000,#000 9% 91%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(#000 93%,#0000 99.5%),linear-gradient(90deg,#0000,#000 9% 91%,#0000);mask-composite:intersect}.rib{height:calc(140*var(--u))}.hero h1{top:calc(106*var(--u))}
+.sc{position:relative;height:calc(318*var(--u));margin:0 0 28px;overflow:hidden;outline:1px solid #DDBB78;outline-offset:5px}.st+.st{margin-top:62px}
+.bg{position:absolute;inset:-9% 0;}.bg img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;display:block}.sc>img{position:absolute;width:calc(338*var(--u));left:50%;transform:translateX(-50%);bottom:calc(-20*var(--u))}.fl{position:absolute;inset:0;width:100%;height:100%}
+.opus{padding-bottom:58px;background-color:#6B1420}.opus h2{font-size:calc(108*var(--u));line-height:.86;letter-spacing:-.05em;margin:22px 0 0 -4px;height:calc(506*var(--u));white-space:nowrap}.hero{background-image:url(img/cloth.webp)!important}.opus .pre{font-size:27px;max-width:8.4em}.opus>*{z-index:1}.big1{position:absolute!important;z-index:0!important;left:0;top:calc(20*var(--u));width:100%;}
+.tb{margin:calc(-26*var(--u)) -32px calc(2*var(--u));}.tb img{display:block;width:100%}.st+.st{margin-top:34px}
+.bag{display:block;width:100%;mix-blend-mode:multiply;margin:-6px 0 18px}
+.yf{position:relative;height:calc(312*var(--u));margin:26px 0 34px;overflow:hidden;background:url(img/cloth.webp) 50% 60%/390px auto #97212B;background-blend-mode:multiply;outline:1px solid #97212B;outline-offset:5px}.yf img{position:absolute;width:calc(326*var(--u));left:0;bottom:calc(-6*var(--u))}
+/* sizes: one calmer scale for the whole page */
+body{font:400 16px/1.5 "Libre Caslon Text",Georgia,serif}section{--ink:color-mix(in srgb,var(--t) 82%,#000)}.club,.opus{--ink:var(--t)}p,li{color:var(--ink)}section{padding:46px 34px 42px}h2{font-size:36px}h3{font-size:28px}h4{font-size:20px}h2+p,h3+p{font-size:16px;margin-top:8px}.st h3+p,.month p{font-style:normal}
+ul{margin-top:16px}li{grid-template-columns:30px minmax(0,1fr);padding:10px 0}li b{font-size:22px}.g li{grid-template-columns:82px 1fr}.num li{grid-template-columns:70px 1fr;padding:10px 0}.num b{font-size:54px}
+.num p,.winter p,.opus li p,.pl li{font-size:15px}.winter li{grid-template-columns:86px 1fr;min-height:62px}.winter b{font-size:25px}.winter small,.opus li b{font:400 14.5px/1.35 "Libre Caslon Text"}.pl em{font-style:italic}
+.get{margin-top:34px}.bag{width:74%;margin:0 auto 14px}.month{padding-bottom:18px}.st+.st{margin-top:22px}
+.tb{width:auto;margin:calc(-14*var(--u)) -34px calc(-16*var(--u));z-index:2}.tb1{margin-top:calc(-58*var(--u));margin-bottom:calc(-34*var(--u));overflow:hidden}.tb1 img{width:114%;max-width:none;margin-left:-7%}.tb4{margin-top:calc(-34*var(--u))}.tb3{margin-top:calc(-34*var(--u));margin-bottom:calc(-34*var(--u))}
+.yf{width:calc(228*var(--u));height:calc(224*var(--u));margin:20px auto 24px 0}.yf img{width:calc(236*var(--u));left:calc(-4*var(--u))}
+.night{width:100%;margin:-4px 0 12px}.sl img{width:82%;margin:0 auto 24px}.club a{font-size:24px}.club p{font-size:15px}
+.opus{padding-top:38px}.opus .pre{font-size:20px}.opus h2{font-size:calc(92*var(--u));height:calc(452*var(--u));margin:12px 0 0 -3px;z-index:0}.opus h2 span{display:inline-block;margin-left:calc(52*var(--u))}.big1{z-index:1!important;left:2%;width:102%;top:calc(-8*var(--u))}
+.rib{display:none}.hero{--h:clamp(630*var(--u),100svh,700*var(--u));--x:calc(var(--h) - 630*var(--u));height:var(--h)}.hero h1{font-size:calc(52*var(--u));top:calc(84*var(--u) + .15*var(--x));left:calc(34*var(--u))}.hero::before{bottom:calc(98*var(--u))}.hero .band{height:calc(86*var(--u));font-size:calc(31*var(--u));padding-bottom:calc(2*var(--u))}
+.gift{width:calc(480*var(--u));left:calc(-47*var(--u));bottom:auto;top:calc(70*var(--u) + .55*var(--x))}h2{text-wrap:balance}
+.seal{width:88px;height:98px}.pm{width:calc(150*var(--u));height:calc(72*var(--u));right:calc(98*var(--u))}
+@media(max-width:350px){.seal{width:90px}.num b{font-size:70px}.num li{grid-template-columns:78px 1fr}.winter li{grid-template-columns:92px 1fr}.winter b{font-size:30px}h4{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.fla{animation:none}}
+.hero .band{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(7*var(--u));text-align:center}.band svg{width:calc(22*var(--u));height:calc(11*var(--u))}.club a:focus-visible{outline:2px solid #DDBB78;outline-offset:-8px}
+.gift{height:auto}.pm{animation:pm .5s .7s cubic-bezier(.3,1.5,.5,1) backwards}@keyframes pm{from{opacity:0;transform:rotate(-14deg) scale(1.7)}}
+.pm{top:calc(18*var(--u))}.seal{top:calc(26*var(--u))}
+@media(max-width:350px){.opus h2 span{margin-left:calc(40*var(--u))}.hero .seal{width:76px}}
+@media(prefers-reduced-motion:reduce){.pm{animation:none}}
+</style></head><body><main>
+<section class="hero"><div class="sm seal"><img src="img/seal.webp" alt="A 1920 Christmas stamp with Santa carrying a child"></div><i class="pm"></i><h1>Merry<br>Christmas,<br>Janus</h1><img class="gift" src="img/gift.webp" width="1440" height="1612" fetchpriority="high" alt="A wrapped present with a tag that says Janus"><i class="rib"></i><p class="band">What’s inside<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M2 2l10 8 10-8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></p></section>
+<section class="intro"><h2>Wine tasting classes at home</h2><p>A three-month membership of Le Club du Dégustateur, a French wine club.</p><div class="get"><img class="bag" src="img/bag.webp" alt="Santa with his sack of toys, from a 1912 picture book"><h2>What you get</h2><ul class="num"><li><b>3</b><span><h4>boxes</h4>One a month, January to March</span></li><li><b>18</b><span><h4>wines to taste</h4>Six small bottles in every box</span></li><li><b>9</b><span><h4>video classes</h4>With your teacher, Yann Rousselin</span></li><li><b>3</b><span><h4>live sessions</h4>To ask him anything</span></li></ul></div></section>
+<section class="months"><div class="month"><h2>Each month</h2><p>The same four things, three times.</p></div>
+<div class="st v"><div class="tb tb1"><img src="img/vials7.webp" alt="Six small bottles of wine"></div><div class="tx"><h3>The box arrives</h3><p>Around the 25th</p><ul><li><b>6</b><span>vinottes: little 2 cl bottles, each with a different wine</span></li><li><b>1</b><span>booklet to read alongside</span></li></ul></div></div><div class="st t"><div class="tb tb2"><img src="img/tablet7.webp" alt="A tablet playing a masterclass"></div><div class="tx"><h3>Watch the classes</h3><p>Whenever you like</p><ul><li><b>1</b><span>masterclass with Yann</span></li><li><b>2</b><span>shorter videos, each on a grape, a region or a style</span></li></ul></div></div><div class="st g"><div class="tb tb3"><img src="img/glass7.webp" alt="A glass of red wine and a tasting sheet"></div><div class="tx"><h3>Taste along</h3><p>Yann talks you through each wine. You fill in the tasting sheet:</p><ul><li><b>Robe</b><span>how it looks</span></li><li><b>Nez</b><span>how it smells</span></li><li><b>Bouche</b><span>how it tastes</span></li><li><b>Finale</b><span>how long it lasts</span></li></ul></div></div><div class="st l"><div class="tb tb4"><img src="img/live7.webp" alt="A live session with Yann on a laptop, with a glass of wine beside it"></div><div class="tx"><h3>Ask him live</h3><p>Once a month</p><ul><li><b>1</b><span>live session with Yann and other members</span></li><li><b>+</b><span>a replay, if you can’t make it</span></li></ul></div></div>
 </section>
-<section class="box reveal">
-<p class="lbl"><span>Each month</span><span></span></p>
-<div class="tiles">
-<div class="tw"><div class="tile" style="--d:0.00s"><p class="tk">Around the 25th</p><p class="tb">The box arrives</p><p class="ts">6 vinottes, little 2 cl bottles, and a booklet</p><svg class="draw" viewBox="0 0 132 84" fill="none" stroke="#2B211C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="2" y="10" width="128" height="72" rx="9"/><path d="M2 28h128M34 4v12M98 4v12"/>
-<circle cx="16.0" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="32.6" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="49.2" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="65.8" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="82.4" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="99.0" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="115.6" cy="42" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="16.0" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="32.6" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="49.2" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="65.8" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="82.4" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="99.0" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="115.6" cy="56" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="16.0" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="32.6" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="49.2" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="82.4" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="99.0" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/><circle cx="115.6" cy="70" r="1.7" fill="#2B211C" stroke="none" opacity=".35"/>
-<text x="65.8" y="74" text-anchor="middle" font-family="Fraunces,serif" font-size="12" font-weight="600" fill="#2B211C" stroke="none">25</text>
-<path class="ring" pathLength="1" d="M82 64c-3-7-15-9-23-6-9 3-11 12-5 16 7 5 21 4 26-2 3-4 1-9-5-11" stroke="#A8232B" stroke-width="1.8"/>
-</svg></div></div>
-<div class="tw"><div class="tile" style="--d:0.12s"><p class="tk">When you like</p><p class="tb">Watch the classes</p><p class="ts">A masterclass and two shorter videos with Yann, each on a grape, a region or a style</p><svg class="draw" viewBox="0 0 132 84" fill="none" stroke="#2B211C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="4" width="88" height="58" rx="5"/><path d="M8 66h116l-6 10H14Z"/>
-<path d="M62 24l11 7-11 7Z"/><path d="M32 53h68"/><path d="M32 53h24" stroke="#A8232B" stroke-width="2"/>
-<circle class="ring" pathLength="1" cx="66" cy="31" r="14" stroke="#A8232B" stroke-width="1.8"/></svg></div></div>
-<div class="tw"><div class="tile" style="--d:0.24s"><p class="tk">Glass in hand</p><p class="tb">Taste along</p><p class="ts">He talks you through each wine, with a tasting sheet to fill in</p><svg class="draw" viewBox="0 0 132 84" fill="none" stroke="#2B211C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h34l-3 26a14 14 0 0 1-28 0Z"/><path d="M35 48v24M24 76h22"/>
-<path class="ring" pathLength="1" d="M20.5 26c9 3 20 3 30 0" stroke="#A8232B" stroke-width="1.8"/>
-<rect x="68" y="6" width="54" height="72" rx="3"/><path d="M84 22h28M84 34h28M84 46h22M84 58h26"/>
-<circle cx="77" cy="22" r="3"/><circle cx="77" cy="34" r="3"/><circle cx="77" cy="46" r="3"/>
-<path class="ring" pathLength="1" d="M74 21l3 3 6-7" stroke="#A8232B" stroke-width="1.8"/></svg></div></div>
-<div class="tw"><div class="tile" style="--d:0.36s"><p class="tk">Once a month</p><p class="tb">Ask him live</p><p class="ts">A session with Yann and other members, with a replay</p><svg class="draw" viewBox="0 0 132 84" fill="none" stroke="#2B211C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h46a12 12 0 0 1 12 12v16a12 12 0 0 1-12 12H32l-12 11V46a12 12 0 0 1-12-12V18A12 12 0 0 1 20 6Z"/>
-<circle cx="30" cy="26" r="2" fill="#2B211C" stroke="none"/><circle cx="43" cy="26" r="2" fill="#2B211C" stroke="none"/><circle cx="56" cy="26" r="2" fill="#2B211C" stroke="none"/>
-<path d="M72 34h40a12 12 0 0 1 12 12v12a12 12 0 0 1-12 12h-2v10l-11-10H72a12 12 0 0 1-12-12V46a12 12 0 0 1 12-12Z" fill="#FBF7F0"/>
-<circle class="blink" cx="72.5" cy="52" r="3.4" fill="#A8232B" stroke="none"/>
-<text x="80" y="56.5" font-family="DM Sans,sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#A8232B" stroke="none">LIVE</text></svg></div></div>
-</div>
-</section>
-<section class="opus reveal">
-<div id="dust" aria-hidden="true"></div>
-<div class="head"><p class="gold">In January's box</p><h2>Opus One</h2><p class="place">Oakville, Napa Valley</p></div>
-<div class="stage"><div class="halo"></div><svg class="bottle" viewBox="0 0 120 344" role="img" aria-label="A bottle of Opus One">
-<ellipse cx="60" cy="342" rx="52" ry="5" fill="#000" fill-opacity=".6" filter="url(#blurf)"/>
-<path d="M48 0h24v84c0 18 36 30 36 66v178a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V150c0-36 36-48 36-66Z" fill="url(#bglass)"/>
-<path d="M48 0h24v84c0 18 36 30 36 66v178a16 16 0 0 1-16 16H28a16 16 0 0 1-16-16V150c0-36 36-48 36-66Z" fill="none" stroke="#E9C987" stroke-opacity=".16" stroke-width="1"/>
-<rect x="46" y="0" width="28" height="58" rx="2" fill="url(#bcap)"/><rect x="46" y="48" width="28" height="3" fill="url(#gold)"/><rect x="46" y="53" width="28" height="1" fill="url(#gold)" opacity=".6"/>
-<g filter="url(#grainf)"><rect x="20" y="194" width="80" height="108" rx="1.5" fill="#F2E9D8"/></g>
-<rect x="25" y="199" width="70" height="98" fill="none" stroke="url(#gold)" stroke-width=".9"/>
-<text x="60" y="236" text-anchor="middle" font-family="Fraunces,serif" font-size="13" letter-spacing="3.2" fill="#1A1214">OPUS</text>
-<text x="60" y="252" text-anchor="middle" font-family="Fraunces,serif" font-size="13" letter-spacing="3.2" fill="#1A1214">ONE</text>
-<path d="M44 262h32" stroke="url(#gold)" stroke-width=".9"/>
-<text x="60" y="277" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="5.4" letter-spacing="1.6" fill="#5A4A3F">NAPA VALLEY</text>
-<text x="60" y="286" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="4.9" letter-spacing="1.4" fill="#5A4A3F">RED WINE</text>
-<g clip-path="url(#bclip)"><rect class="sweep" x="0" y="0" width="22" height="344" fill="#FFFFFF" fill-opacity=".13"/><rect x="20" y="140" width="5" height="190" rx="2.5" fill="#FFFFFF" fill-opacity=".1"/><path d="M50 4v80" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="2"/></g>
-</svg></div>
-<p class="body">Robert Mondavi and Baron Philippe de Rothschild of Château Mouton Rothschild first talked about it in 1970: a Bordeaux-style red, made in California. It became one of Napa Valley's most famous and most expensive wines.</p>
-<div class="facts"><div><b>1979</b><span>first vintage</span></div><div><b>5</b><span>Bordeaux grapes, mostly Cabernet Sauvignon</span></div><div><b>2 cl</b><span>vinotte, with a class just for it</span></div></div>
-<p class="notes" style="margin-bottom:0">Expect blackcurrant, dark cherry and violet, with vanilla and spice from French oak.</p>
-</section>
-<section class="teacher">
-<p class="lbl"><span>Your teacher</span><span></span></p>
-<div class="who"><img src="yann.jpg" width="84" height="84" alt="Yann Rousselin"><div><p class="name">Yann Rousselin</p><p class="role">Founder of Le Coam, a wine school in Paris</p></div></div>
-<div class="list">
-<p>An engineer who switched to wine and trained in oenology</p>
-<p>Holds the WSET Advanced certificate, the wine trade's standard course</p>
-<p><a class="book" href="https://www.amazon.fr/dp/2340083494"><span>Wrote the book <em>Le Vin pas à pas</em></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg></a></p>
-</div>
-</section>
-<section class="winter reveal">
-<p class="lbl"><span>Your winter</span><span></span></p>
-<div class="tl"><span class="line"></span>
-<div class="step now" style="--d:.4s"><span class="dot"></span><p class="when">25 December</p><p class="what">You open this</p></div>
-<div class="step" style="--d:1.5s"><span class="dot"></span><p class="when">Early January</p><p class="what">Logins arrive by email</p><p class="more">With ten starter classes to watch straight away.</p></div>
-<div class="step" style="--d:2.6s"><span class="dot"></span><p class="when">25 to 30 January</p><p class="what">The first box, with the Opus One</p></div>
-<div class="step" style="--d:3.7s"><span class="dot"></span><p class="when">25 to 28 February</p><p class="what">The second box</p></div>
-<div class="step" style="--d:4.8s"><span class="dot"></span><p class="when">25 to 30 March</p><p class="what">The third and last box</p></div>
-</div>
-</section>
-
-<nav class="more-links"><a class="l1" href="https://www.lecoam.eu/offrir-le-club-du-degustateur-noel/"><span><b>The club</b><small>Le Coam's page about this gift, in French</small></span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l6 6-6 6"/></svg></a></nav>
-</main>
-<script>
-(function(){
-var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var els=document.querySelectorAll('.reveal');
-if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
-else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.18});els.forEach(function(e){io.observe(e)});}
-
-var page=document.querySelector('.page'),art=document.querySelector('.hero-art'),opened=false;
-function confetti(){
-var c=document.createElement('canvas');c.id='confetti';document.body.appendChild(c);var x=c.getContext('2d'),dpr=Math.min(window.devicePixelRatio||1,2),W=innerWidth,H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.scale(dpr,dpr);
-var cols=['#E9C987','#C9A35E','#B3262F','#D9505A','#1F4B3A','#2F6B4F','#FBF3E6'],P=[];
-var r=art.getBoundingClientRect(),ox=r.left+r.width*190/380,oy=r.top+r.height*268/400;
-function burst(n,X,Y,ang,spread,sp){for(var i=0;i<n;i++){var a=(ang+(Math.random()-.5)*spread)*Math.PI/180,v=sp*(.45+Math.random()*.75);P.push({x:X,y:Y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,w:5+Math.random()*7,h:3+Math.random()*5,r:Math.random()*6,vr:(Math.random()-.5)*.35,f:Math.random()*6,c:cols[i%cols.length],s:Math.random()<.18})}}
-burst(170,ox,oy,-90,110,17);
-setTimeout(function(){burst(70,0,H*.62,-62,40,19);burst(70,W,H*.62,-118,40,19)},380);
-setTimeout(function(){burst(90,ox,oy,-90,70,14)},700);
-var t0=performance.now();
-(function f(t){x.clearRect(0,0,W,H);var alive=0;P.forEach(function(p){p.vx*=.985;p.vy=p.vy*.985+.32;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.f+=.12;if(p.y<H+40){alive++;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;if(p.s){x.beginPath();x.arc(0,0,p.h*.6,0,7);x.fill()}else x.fillRect(-p.w/2,-p.h/2*Math.cos(p.f),p.w,p.h*Math.cos(p.f));x.restore()}});
-if(alive&&t-t0<9000)requestAnimationFrame(f);else c.remove();})(t0);
-}
-function openGift(){if(opened)return;opened=true;page.classList.add('opened');if(navigator.vibrate)navigator.vibrate(40);if(!reduce)confetti();}
-art.addEventListener('click',openGift);document.querySelector('.hint').addEventListener('click',openGift);
-if(reduce)openGift();
-
-if(!reduce){
-var d=document.getElementById('dust');for(var i=0;i<20;i++){var s=document.createElement('span');s.className='dust';var z=(1.5+Math.random()*2.5).toFixed(1)+'px';s.style.left=(Math.random()*100).toFixed(1)+'%';s.style.width=z;s.style.height=z;s.style.animationDuration=(9+Math.random()*8).toFixed(1)+'s';s.style.animationDelay=(-Math.random()*17).toFixed(1)+'s';d.appendChild(s);}}
-})();
-</script>
-</body>
-</html>
+<section class="opus"><p class="pre">One of January’s six wines is an</p><h2>Opus<br><span>One</span></h2><img class="big1" src="img/opus7.webp" alt="A bottle of Opus One with a poured glass, grapes and a cork"><ul><li><b>From</b><span><h4>Oakville, Napa Valley</h4></span></li><li><b>First vintage</b><span><h4>1979</h4></span></li><li><b>Grapes</b><span><h4>Five from Bordeaux</h4>Mostly Cabernet Sauvignon</span></li><li><b>Taste</b><span><h4>Blackcurrant, dark cherry and violet</h4>With vanilla and spice from French oak</span></li><li><b>Your pour</b><span><h4>A 2 cl vinotte</h4>With a class just for it</span></li></ul></section>
+<section class="winter"><img class="night" src="img/night.webp" alt="A sleigh crossing the snow by moonlight, from a 1912 picture book"><div><h2>Your winter</h2><ul><li><b>25<small>December</small></b><span><h4>You open this</h4></span></li><li><b>Early<small>January</small></b><span><h4>Your logins arrive by email</h4>With ten starter classes to watch straight away</span></li><li><b>25–30<small>January</small></b><span><h4>First box</h4>With the Opus One</span></li><li><b>25–28<small>February</small></b><span><h4>Second box</h4></span></li><li><b>25–30<small>March</small></b><span><h4>Third and last box</h4></span></li></ul></div></section>
+<section class="teach"><h2>Your teacher</h2><div class="yf"><img src="img/yann.webp" alt="Yann Rousselin"></div><div class="tx"><h3>Yann Rousselin</h3><p>Founder of Le Coam, a wine school in Paris</p><ul class="pl"><li>An engineer who switched to wine and trained in oenology</li><li>Holds the WSET Advanced certificate, the wine trade’s standard course</li><li>Wrote the book <em>Le Vin pas à pas</em></li></ul></div></section>
+<section class="club"><div class="sl"><img src="img/sleigh.webp" alt="Santa’s sleigh setting off, from a 1912 picture book"></div><a href="https://www.lecoam.eu/offrir-le-club-du-degustateur-noel/">See the club at Le Coam</a><p>Their page about this gift, in French</p></section>
+</main></body></html>
